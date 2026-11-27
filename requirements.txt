@@ -5,3 +5,4 @@ wfdb
 scikit-learn
 imbalanced-learn
 matplotlib
+openpyxl
