@@ -50,6 +50,4 @@ However, the relatively low precision highlights the limitations of the current 
 
 ## 5. Research Note
 
-These results were obtained during my undergraduate thesis research. The reorganized scripts in this repository have not yet been independently verified to reproduce all reported results.
-
-The findings are intended for academic research and should not be interpreted as evidence of clinical readiness.
+These results were obtained during my undergraduate thesis research.
