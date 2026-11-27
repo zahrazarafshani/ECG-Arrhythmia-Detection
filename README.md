@@ -88,3 +88,45 @@ My research interests include biomedical signal processing, machine learning, st
 
 ## Note
 This repository is based on my undergraduate research.
+## How to Run
+
+To reproduce the analysis, follow these steps from the root directory of the project.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/zahrazarafshani/ECG-Arrhythmia-Detection.git
+cd ECG-Arrhythmia-Detection
+```
+
+### 2. Install the required libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Download the dataset
+
+```bash
+python -c "import wfdb; wfdb.dl_database('mitdb', dl_dir='data')"
+```
+
+### 4. Run the analysis
+
+```bash
+python src/qrs_detection.py
+python src/feature_extraction.py
+python src/ml_classification.py
+python src/cross_validation.py
+python src/feature_importance.py
+python src/feature_selection.py
+python src/final_model.py
+```
+
+### 5. View the results
+
+The generated CSV and Excel files will be saved in the `results/` directory, and the ROC curve will be saved in the `figures/` directory.
+
+## Reproducibility
+
+A fixed random seed (42) was used throughout the machine learning experiments to support reproducibility.
