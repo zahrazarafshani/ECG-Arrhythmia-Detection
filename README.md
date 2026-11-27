@@ -43,23 +43,25 @@ Each model was evaluated using accuracy, sensitivity, specificity, precision, an
 ## ECG Features
 
 The following 11 features were extracted for classification:
-Category | Features 
-Temporal | Pre-RR, Post-RR, RR Ratio
-Statistical | Mean, Standard Deviation, Minimum, Maximum
-Amplitude and Energy | Peak-to-Peak, Energy, RMS
-Morphological | QRS Width
+| Category | Features |
+|---|---|
+| Temporal | Pre-RR, Post-RR, RR Ratio |
+| Statistical | Mean, Standard Deviation, Minimum, Maximum |
+| Amplitude and Energy | Peak-to-Peak, Energy, RMS |
+| Morphological | QRS Width |
 
 ## Main Findings
 
 The Pan–Tompkins algorithm achieved an overall sensitivity of 87.25%, precision of 88.96%, and an F1-score of 88.09% in QRS detection.
 Among the four machine learning models, Random Forest showed the best overall classification performance before applying SMOTE.
 
-Metric | Random Forest
-Accuracy | 78.60%
-Sensitivity | 78.58%
-Specificity | 78.60%
-Precision | 40.47%
-F1-Score | 53.43%
+| Metric | Random Forest |
+|---|---:|
+| Accuracy | 78.60% |
+| Sensitivity | 78.58% |
+| Specificity | 78.60% |
+| Precision | 40.47% |
+| F1-Score | 53.43% |
 One of the important aspects of this project was understanding why accuracy alone is not sufficient when evaluating medical classification models, particularly when working with imbalanced datasets.
 
 ## Tools and Libraries
