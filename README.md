@@ -62,6 +62,7 @@ Among the four machine learning models, Random Forest showed the best overall cl
 | Specificity | 78.60% |
 | Precision | 40.47% |
 | F1-Score | 53.43% |
+
 One of the important aspects of this project was understanding why accuracy alone is not sufficient when evaluating medical classification models, particularly when working with imbalanced datasets.
 
 ## Tools and Libraries
