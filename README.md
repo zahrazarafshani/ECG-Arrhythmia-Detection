@@ -88,5 +88,3 @@ My research interests include biomedical signal processing, machine learning, st
 
 ## Note
 This repository is based on my undergraduate research.
-
-This project is intended for research and educational purposes, not clinical diagnosis.
